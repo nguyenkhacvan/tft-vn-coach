@@ -47,7 +47,7 @@ meta và chuẩn bị llama-server.
 ### Model LLM (tùy chọn)
 
 Tải `tft-qwen3-0.6b-q8_0.gguf` (639.447.008 byte) từ
-[Google Drive](https://drive.google.com/file/d/1hZLvtCaca-LWDrFlGi8ttO8HB1cCnWZL/view),
+[Google Drive](https://github.com/nguyenkhacvan/tft-vn-coach/releases/tag/v1.6.5),
 kiểm tra SHA-256, đặt cạnh `run.bat`:
 
 ```text

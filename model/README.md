@@ -5,6 +5,6 @@
 
 File vượt giới hạn 100 MB của GitHub nên không nằm trong repo.
 Tải từ Drive:
-https://drive.google.com/file/d/1hZLvtCaca-LWDrFlGi8ttO8HB1cCnWZL/view
+https://github.com/nguyenkhacvan/tft-vn-coach/releases/tag/v1.6.5
 hoặc nguồn trong README chính, kiểm SHA-256, đặt cạnh `run.bat`.
 Không có model coach vẫn chạy MetaTFT-only.
