@@ -1,0 +1,11 @@
+requests>=2.31.0
+mss>=9.0.1
+Pillow>=10.0.0
+numpy>=1.26.0
+# rapidocr-onnxruntime ghim ==1.4.4 co chu y: day la ban moi nhat tren PyPI
+# (tinh den 12/12/2026) VA la ban duy nhat da verify wheel (3 file .onnx di kem,
+# khong tai model luc chay); chi bump sau khi verify lai wheel cua ban moi.
+# 1.4.4 yeu cau Python >=3.6,<3.13 nen build chi ho tro Python 3.12 (khong ho tro 3.13+).
+rapidocr-onnxruntime==1.4.4
+PySide6>=6.7.0
+keyboard>=0.13.5

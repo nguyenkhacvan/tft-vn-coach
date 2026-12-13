@@ -1,0 +1,696 @@
+{
+ "coach_source": "tft_vn_coach/vision.py DEFAULT_REGIONS_1920x1080 (calibrated on standalone TFT VN 1920x1080 DPI 100%, 12/12/2026)",
+ "description": "Reference 1920x1080 regions next to the coach's current regions, with source attribution per region and a status field (agree / disagree-resolve-by-calibrate). Numeric coordinates are facts used as reference values only. Coach regions are NEVER overwritten with reference values — disagreements are resolved by --calibrate screenshots on the real PC.",
+ "reference_only": {
+  "GijungKim HUD strip (fractional)": {
+   "note": "(0.24W, 0.73H)-(0.76W, 1.0H) at 1920x1080; whole bottom HUD strip, not individual fields.",
+   "rect": [
+    461,
+    788,
+    998,
+    292
+   ],
+   "status": "reference-only"
+  },
+  "montador-tft item bench column": {
+   "note": "x 18-67, 10 slots, 72px step (2560x1440 x0.75). The only repo mapping the waiting-items column. The coach does not read the item bench yet; y origin was not recorded in the research notes — measure on the real PC before use.",
+   "rect": [
+    18,
+    0,
+    49,
+    720
+   ],
+   "status": "reference-only"
+  }
+ },
+ "regions": {
+  "augment_1": {
+   "note": "Coach augment height is 32px in v1.3 (was 36px); y 410 matches the auto estimate.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match at 32px height.",
+     "rect": [
+      490,
+      410,
+      240,
+      32
+     ],
+     "status": "agree"
+    },
+    "TFT-OCR-BOT": {
+     "note": "AUGMENT_POS 1 (x=417,552)-(x2=687,582) dạng góc -> [417, 552, 270, 30], khớp đúng file nguồn. y 552-582, h 30 (old client); y differs by ~142px from coach y 410, different client layout era, verify on the real VN client.",
+     "rect": [
+      417,
+      552,
+      270,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 72-76"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "Chỉ y=0.4 (=432) có nguồn (3 augment name bands at y 0.4). Rect cũ [384,432,1152,54] đã bỏ: x/w/h là ước lượng từ dải shop, chưa verify. Đo lại x/w/h trên máy thật trước khi dùng; coach y 410 nằm cùng dải y.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    390,
+    528,
+    285,
+    36
+   ]
+  },
+  "augment_2": {
+   "note": "Same as augment_1.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match at 32px height.",
+     "rect": [
+      840,
+      410,
+      240,
+      32
+     ],
+     "status": "agree"
+    },
+    "TFT-OCR-BOT": {
+     "note": "AUGMENT_POS 2 (x=825,552)-(x2=1095,582) dạng góc -> [825, 552, 270, 30], khớp đúng file nguồn. y 552-582, h 30 (old client); y differs by ~142px from coach y 410, different client layout era, verify on the real VN client.",
+     "rect": [
+      825,
+      552,
+      270,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 72-76"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "Chỉ y=0.4 (=432) có nguồn (3 augment name bands at y 0.4). Rect cũ [384,432,1152,54] đã bỏ: x/w/h là ước lượng từ dải shop, chưa verify. Đo lại x/w/h trên máy thật trước khi dùng; coach y 410 nằm cùng dải y.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    820,
+    528,
+    285,
+    36
+   ]
+  },
+  "augment_3": {
+   "note": "Same as augment_1.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match at 32px height.",
+     "rect": [
+      1190,
+      410,
+      240,
+      32
+     ],
+     "status": "agree"
+    },
+    "TFT-OCR-BOT": {
+     "note": "AUGMENT_POS 3 (x=1230,552)-(x2=1500,582) dạng góc -> [1230, 552, 270, 30], khớp đúng file nguồn. y 552-582, h 30 (old client); y differs by ~142px from coach y 410, different client layout era, verify on the real VN client.",
+     "rect": [
+      1230,
+      552,
+      270,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 72-76"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "Chỉ y=0.4 (=432) có nguồn (3 augment name bands at y 0.4). Rect cũ [384,432,1152,54] đã bỏ: x/w/h là ước lượng từ dải shop, chưa verify. Đo lại x/w/h trên máy thật trước khi dùng; coach y 410 nằm cùng dải y.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1250,
+    528,
+    285,
+    36
+   ]
+  },
+  "gold": {
+   "note": "Coach gold matches the CURRENT JinChanChanTool template exactly.",
+   "references": {
+    "JinChanChanTool current template": {
+     "note": "Exact match.",
+     "rect": [
+      1020,
+      880,
+      65,
+      30
+     ],
+     "status": "agree"
+    },
+    "JinChanChanTool legacy template": {
+     "note": "Legacy gold is 70px left of coach/current.",
+     "rect": [
+      950,
+      880,
+      65,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "TFT-OCR-BOT": {
+     "note": "GOLD_POS (870,883)-(920,909) dạng góc -> [870,883,50,26], khớp đúng file nguồn. Old-client era gold rect, 150px left of coach; do not use.",
+     "rect": [
+      870,
+      883,
+      50,
+      26
+     ],
+     "status": "disagree-resolve-by-calibrate",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) line 66"
+    },
+    "montador-tft (x0.75)": {
+     "note": "From (1222,1178)-(1275,1214) on 2560x1440; ~100px left of coach.",
+     "rect": [
+      917,
+      884,
+      40,
+      27
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "{x:0.48, y:0.9, w:0.07, h:0.05}; y band differs (972 vs coach 880) — ndh0408 anchors to the client rect, coach to the desktop; verify on the real client.",
+     "rect": [
+      922,
+      972,
+      134,
+      54
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1005,
+    882,
+    65,
+    30
+   ]
+  },
+  "hp": {
+   "note": "Coach HP rect matches the auto estimate exactly.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match; estimate, unverified on a real machine.",
+     "rect": [
+      95,
+      1015,
+      55,
+      28
+     ],
+     "status": "agree"
+    }
+   },
+   "coach": [
+    1780,
+    188,
+    54,
+    30
+   ]
+  },
+  "level": {
+   "note": "Coach level rect matches the JinChanChanTool-derived auto estimate exactly.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match; still an estimate, never measured on a real machine.",
+     "rect": [
+      198,
+      1010,
+      45,
+      30
+     ],
+     "status": "agree"
+    },
+    "montador-tft (x0.75)": {
+     "note": "Level/XP combined band (300,1165)-(560,1222) on 2560x1440; montador reads XP and derives level because the big level number OCRs poorly.",
+     "rect": [
+      225,
+      874,
+      195,
+      43
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "{x:0, y:0.9, w:0.12, h:0.05}; wide band, client-rect anchored.",
+     "rect": [
+      0,
+      972,
+      230,
+      54
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    336,
+    878,
+    86,
+    36
+   ]
+  },
+  "shop_1": {
+   "note": "Coach shop x is ~69px too far left vs the CURRENT JinChanChanTool template — the #1 calibration check. Coach gold matches the current template exactly, so coach regions are a mix of legacy (shop) + current (gold) layouts.",
+   "references": {
+    "JinChanChanTool current template (XJYdemons, GPL-3.0, TftCoordinateTemplates.cs)": {
+     "note": "x +68 vs coach; anchor bottom-center, scale = clientHeight/1080.",
+     "rect": [
+      553,
+      1040,
+      120,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool legacy template (LegacyTftCoordinateTemplates.cs, old LoL-process client)": {
+     "note": "Coach matches legacy (x 485, y ~1040).",
+     "rect": [
+      485,
+      1040,
+      120,
+      30
+     ],
+     "status": "agree"
+    },
+    "TFT-OCR-BOT (jfd02, GPL-3.0, Set 11, old client era)": {
+     "note": "SHOP_POS origin (481,1039) + CHAMP_NAME_POS slot 1 crop (3,5)-(120,24) trong ảnh shop -> [x=484, y=1044, w=117, h=19] (w = x2-x1, h = y2-y1). Giá trị cũ w=120 đã sai (lấy x2 làm w); đã sửa theo đúng file nguồn. Trong 1-2px của coach ở x/y; w khác coach (coach 130) vì đây là crop tên trong ảnh shop.",
+     "rect": [
+      484,
+      1044,
+      117,
+      19
+     ],
+     "status": "agree",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 54, 57"
+    },
+    "montador-tft (joaoploliveira, MIT, 2560x1440 x0.75)": {
+     "note": "Full shop CARD rect (not name strip); x 448 is the card left edge.",
+     "rect": [
+      448,
+      928,
+      192,
+      146
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "ndh0408 fractional ROI (tft-advisor, MIT)": {
+     "note": "Whole shop strip {x:0.20, y:0.895, w:0.60, h:0.105}; coach shop_1 sits inside it.",
+     "rect": [
+      384,
+      967,
+      1152,
+      113
+     ],
+     "status": "agree"
+    }
+   },
+   "coach": [
+    550,
+    1044,
+    145,
+    28
+   ]
+  },
+  "shop_2": {
+   "note": "Same ~69px question as shop_1.",
+   "references": {
+    "JinChanChanTool current template": {
+     "note": "x +69 vs coach.",
+     "rect": [
+      755,
+      1040,
+      115,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool legacy template": {
+     "note": "Legacy x 742 vs coach 686 (coach slot spacing differs from legacy too).",
+     "rect": [
+      742,
+      1040,
+      115,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "TFT-OCR-BOT": {
+     "note": "SHOP_POS origin (481,1039) + CHAMP_NAME_POS slot 2 crop (204,5)-(320,24) trong ảnh shop -> [x=685, y=1044, w=116, h=19] (w = x2-x1, h = y2-y1). Giá trị cũ w=120 đã sai (lấy x2 làm w); đã sửa theo đúng file nguồn. Trong 1-2px của coach ở x/y; w khác coach (coach 130) vì đây là crop tên trong ảnh shop.",
+     "rect": [
+      685,
+      1044,
+      116,
+      19
+     ],
+     "status": "agree",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 54, 58"
+    },
+    "montador-tft (x0.75)": {
+     "note": "Full shop card rect.",
+     "rect": [
+      650,
+      928,
+      192,
+      146
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    751,
+    1044,
+    145,
+    28
+   ]
+  },
+  "shop_3": {
+   "note": "Same ~69px question as shop_1.",
+   "references": {
+    "JinChanChanTool current template": {
+     "note": "x +69 vs coach.",
+     "rect": [
+      957,
+      1040,
+      130,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool legacy template": {
+     "note": "Legacy x 945 vs coach 888.",
+     "rect": [
+      945,
+      1040,
+      130,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "TFT-OCR-BOT": {
+     "note": "SHOP_POS origin (481,1039) + CHAMP_NAME_POS slot 3 crop (407,5)-(522,24) trong ảnh shop -> [x=888, y=1044, w=115, h=19] (w = x2-x1, h = y2-y1). Giá trị cũ w=120 đã sai (lấy x2 làm w); đã sửa theo đúng file nguồn. Trong 1-2px của coach ở x/y; w khác coach (coach 130) vì đây là crop tên trong ảnh shop.",
+     "rect": [
+      888,
+      1044,
+      115,
+      19
+     ],
+     "status": "agree",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 54, 59"
+    },
+    "montador-tft (x0.75)": {
+     "note": "Full shop card rect.",
+     "rect": [
+      853,
+      928,
+      192,
+      146
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    953,
+    1044,
+    145,
+    28
+   ]
+  },
+  "shop_4": {
+   "note": "Same ~69px question as shop_1.",
+   "references": {
+    "JinChanChanTool current template": {
+     "note": "x +70 vs coach.",
+     "rect": [
+      1159,
+      1040,
+      120,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool legacy template": {
+     "note": "Legacy x 1145 vs coach 1089.",
+     "rect": [
+      1145,
+      1040,
+      120,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "TFT-OCR-BOT": {
+     "note": "SHOP_POS origin (481,1039) + CHAMP_NAME_POS slot 4 crop (608,5)-(712,24) trong ảnh shop -> [x=1089, y=1044, w=104, h=19] (w = x2-x1, h = y2-y1). Giá trị cũ w=120 đã sai (lấy x2 làm w); đã sửa theo đúng file nguồn. Trong 1-2px của coach ở x/y; w khác coach (coach 130) vì đây là crop tên trong ảnh shop.",
+     "rect": [
+      1089,
+      1044,
+      104,
+      19
+     ],
+     "status": "agree",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 54, 60"
+    },
+    "montador-tft (x0.75)": {
+     "note": "Full shop card rect.",
+     "rect": [
+      1054,
+      928,
+      192,
+      146
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1155,
+    1044,
+    145,
+    28
+   ]
+  },
+  "shop_5": {
+   "note": "Same ~69px question as shop_1.",
+   "references": {
+    "JinChanChanTool current template": {
+     "note": "x +71 vs coach.",
+     "rect": [
+      1361,
+      1040,
+      130,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool legacy template": {
+     "note": "Legacy x 1345 vs coach 1290.",
+     "rect": [
+      1345,
+      1040,
+      130,
+      30
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "TFT-OCR-BOT": {
+     "note": "SHOP_POS origin (481,1039) + CHAMP_NAME_POS slot 5 crop (808,5)-(912,24) trong ảnh shop -> [x=1289, y=1044, w=104, h=19] (w = x2-x1, h = y2-y1). Giá trị cũ w=120 đã sai (lấy x2 làm w); đã sửa theo đúng file nguồn. Trong 1-2px của coach ở x/y; w khác coach (coach 130) vì đây là crop tên trong ảnh shop.",
+     "rect": [
+      1289,
+      1044,
+      104,
+      19
+     ],
+     "status": "agree",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) lines 54, 61"
+    },
+    "montador-tft (x0.75)": {
+     "note": "Full shop card rect.",
+     "rect": [
+      1256,
+      928,
+      192,
+      146
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1357,
+    1044,
+    145,
+    28
+   ]
+  },
+  "stage": {
+   "note": "Coach stage rect matches the auto estimate exactly.",
+   "references": {
+    "GijungKim fractional ROI (set19-tft-coach, MIT)": {
+     "note": "Top strip (0.34W,0)-(0.66W,0.09H); whole top strip, not just the stage text.",
+     "rect": [
+      653,
+      0,
+      614,
+      97
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match; estimate, unverified on a real machine.",
+     "rect": [
+      920,
+      5,
+      80,
+      28
+     ],
+     "status": "agree"
+    },
+    "TFT-OCR-BOT": {
+     "note": "ROUND_POS (753,10)-(870,34) dạng góc -> [753,10,117,24], khớp đúng file nguồn. Old-client era; wider and further left than coach.",
+     "rect": [
+      753,
+      10,
+      117,
+      24
+     ],
+     "status": "disagree-resolve-by-calibrate",
+     "source": "jfd02/TFT-OCR-BOT screen_coords.py @ c3c8a7e3c483b79ad38f59f9b0ef0a70b68a0e35 (https://github.com/jfd02/TFT-OCR-BOT) line 35"
+    },
+    "montador-tft (x0.75)": {
+     "note": "From (900,4)-(1250,46) on 2560x1440; much wider band.",
+     "rect": [
+      675,
+      3,
+      262,
+      32
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    },
+    "ndh0408 fractional ROI": {
+     "note": "{x:0.44, y:0, w:0.10, h:0.045}; top-center band, wider than coach.",
+     "rect": [
+      845,
+      0,
+      192,
+      49
+     ],
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    745,
+    4,
+    130,
+    28
+   ]
+  },
+  "xp": {
+   "note": "Coach XP rect matches the auto estimate exactly.",
+   "references": {
+    "JinChanChanTool / auto estimate (GameStateReader)": {
+     "note": "Exact match; estimate, unverified on a real machine.",
+     "rect": [
+      285,
+      1012,
+      55,
+      26
+     ],
+     "status": "agree"
+    }
+   },
+   "coach": [
+    458,
+    880,
+    72,
+    30
+   ]
+  },
+  "shop_art_1": {
+   "note": "v1.4 shop card ART region for template cross-check + grayed signal. UNCALIBRATED ESTIMATE derived from the shop name regions (190x110 art centred on each name centre, bottom flush with name strip y=1042). No external reference; resolve by --calibrate on the real PC.",
+   "references": {
+    "coach v1.4 estimate (no external source)": {
+     "note": "Estimate only — measure from debug_crops/ before trusting.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    548,
+    928,
+    192,
+    114
+   ]
+  },
+  "shop_art_2": {
+   "note": "v1.4 shop card ART region for template cross-check + grayed signal. UNCALIBRATED ESTIMATE derived from the shop name regions (190x110 art centred on each name centre, bottom flush with name strip y=1042). No external reference; resolve by --calibrate on the real PC.",
+   "references": {
+    "coach v1.4 estimate (no external source)": {
+     "note": "Estimate only — measure from debug_crops/ before trusting.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    750,
+    928,
+    192,
+    114
+   ]
+  },
+  "shop_art_3": {
+   "note": "v1.4 shop card ART region for template cross-check + grayed signal. UNCALIBRATED ESTIMATE derived from the shop name regions (190x110 art centred on each name centre, bottom flush with name strip y=1042). No external reference; resolve by --calibrate on the real PC.",
+   "references": {
+    "coach v1.4 estimate (no external source)": {
+     "note": "Estimate only — measure from debug_crops/ before trusting.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    952,
+    928,
+    192,
+    114
+   ]
+  },
+  "shop_art_4": {
+   "note": "v1.4 shop card ART region for template cross-check + grayed signal. UNCALIBRATED ESTIMATE derived from the shop name regions (190x110 art centred on each name centre, bottom flush with name strip y=1042). No external reference; resolve by --calibrate on the real PC.",
+   "references": {
+    "coach v1.4 estimate (no external source)": {
+     "note": "Estimate only — measure from debug_crops/ before trusting.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1154,
+    928,
+    192,
+    114
+   ]
+  },
+  "shop_art_5": {
+   "note": "v1.4 shop card ART region for template cross-check + grayed signal. UNCALIBRATED ESTIMATE derived from the shop name regions (190x110 art centred on each name centre, bottom flush with name strip y=1042). No external reference; resolve by --calibrate on the real PC.",
+   "references": {
+    "coach v1.4 estimate (no external source)": {
+     "note": "Estimate only — measure from debug_crops/ before trusting.",
+     "rect": null,
+     "status": "disagree-resolve-by-calibrate"
+    }
+   },
+   "coach": [
+    1356,
+    928,
+    192,
+    114
+   ]
+  }
+ }
+}

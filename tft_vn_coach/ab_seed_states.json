@@ -1,0 +1,4337 @@
+[
+ {
+  "stage": "2-1",
+  "level": 4,
+  "xp": 4,
+  "xp_max": 10,
+  "gold": 2,
+  "hp": 61,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Ashe",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Ziggs",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yorick",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Varus",
+    "cost": 1
+   },
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Vi",
+    "cost": 5
+   },
+   {
+    "name": "Kayn",
+    "cost": 1
+   },
+   {
+    "name": "Dr. Mundo",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Juggernaut Ashe"
+ },
+ {
+  "stage": "2-2",
+  "level": 4,
+  "xp": 6,
+  "xp_max": 10,
+  "gold": 44,
+  "hp": 58,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Jax",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "B.F. Sword",
+   "Chain Vest",
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Thresh",
+    "cost": 4
+   },
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Nunu & Willump",
+    "cost": 5
+   },
+   {
+    "name": "Bard",
+    "cost": 3
+   },
+   {
+    "name": "Briar",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Bodyguard Jax"
+ },
+ {
+  "stage": "2-5",
+  "level": 5,
+  "xp": 14,
+  "xp_max": 20,
+  "gold": 44,
+  "hp": 96,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Smeech",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Yone",
+    "cost": 4
+   },
+   {
+    "name": "Swain",
+    "cost": 3
+   },
+   {
+    "name": "Draven",
+    "cost": 3
+   },
+   {
+    "name": "Tristana",
+    "cost": 2
+   },
+   {
+    "name": "Seraphine",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Swiftstriker Kayle"
+ },
+ {
+  "stage": "3-1",
+  "level": 5,
+  "xp": 15,
+  "xp_max": 20,
+  "gold": 12,
+  "hp": 77,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jhin",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Thresh",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Lucian",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest",
+   "Needlessly Large Rod",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Katarina",
+    "cost": 1
+   },
+   {
+    "name": "Braum",
+    "cost": 3
+   },
+   {
+    "name": "Alune",
+    "cost": 4
+   },
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Classical Thresh"
+ },
+ {
+  "stage": "3-2",
+  "level": 6,
+  "xp": 29,
+  "xp_max": 36,
+  "gold": 50,
+  "hp": 77,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aphelios",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ezreal",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kayn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Sett",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Jhin",
+    "cost": 4
+   },
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "name": "Draven",
+    "cost": 3
+   },
+   {
+    "name": "Shyvana",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Heartsteel Sett"
+ },
+ {
+  "stage": "3-5",
+  "level": 6,
+  "xp": 4,
+  "xp_max": 36,
+  "gold": 30,
+  "hp": 39,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Chain Vest",
+   "Giant's Belt",
+   "Sparring Gloves"
+  ],
+  "shop": [
+   {
+    "name": "Baron Nashor",
+    "cost": 7
+   },
+   {
+    "name": "Ekko",
+    "cost": 3
+   },
+   {
+    "name": "Garen",
+    "cost": 4
+   },
+   {
+    "name": "Rell",
+    "cost": 5
+   },
+   {
+    "name": "K'Sante",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Juggernaut Vayne"
+ },
+ {
+  "stage": "4-1",
+  "level": 7,
+  "xp": 12,
+  "xp_max": 56,
+  "gold": 12,
+  "hp": 87,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Kennen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Qiyana",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Swain",
+    "cost": 3
+   },
+   {
+    "name": "Lucian",
+    "cost": 2
+   },
+   {
+    "name": "Ashe",
+    "cost": 2
+   },
+   {
+    "name": "Alune",
+    "cost": 4
+   },
+   {
+    "name": "K'Sante",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Renegade Qiyana"
+ },
+ {
+  "stage": "4-2",
+  "level": 7,
+  "xp": 29,
+  "xp_max": 56,
+  "gold": 30,
+  "hp": 61,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lillia",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Nasus",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Tear Of The Goddess",
+   "Chain Vest",
+   "Needlessly Large Rod",
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Jinx",
+    "cost": 4
+   },
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Annie",
+    "cost": 2
+   },
+   {
+    "name": "Sett",
+    "cost": 1
+   },
+   {
+    "name": "Draven",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Bodyguard Kennen"
+ },
+ {
+  "stage": "4-5",
+  "level": 8,
+  "xp": 35,
+  "xp_max": 80,
+  "gold": 2,
+  "hp": 48,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Alistar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Pyke",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Negatron Cloak",
+   "B.F. Sword",
+   "Needlessly Large Rod",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Draven",
+    "cost": 3
+   },
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   },
+   {
+    "name": "Seraphine",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Renegade Aurora"
+ },
+ {
+  "stage": "5-1",
+  "level": 8,
+  "xp": 69,
+  "xp_max": 80,
+  "gold": 0,
+  "hp": 55,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Amumu",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Briar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Camille",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kayn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Viego",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yasuo",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Giant's Belt",
+   "Spatula"
+  ],
+  "shop": [
+   {
+    "name": "Vi",
+    "cost": 5
+   },
+   {
+    "name": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "name": "Aphelios",
+    "cost": 5
+   },
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Slayer Viego"
+ },
+ {
+  "stage": "5-2",
+  "level": 9,
+  "xp": 33,
+  "xp_max": 100,
+  "gold": 5,
+  "hp": 64,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Garen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kobuko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Ziggs",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Tristana",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Teemo",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Tibbers",
+    "cost": 3
+   },
+   {
+    "name": "Olaf",
+    "cost": 1
+   },
+   {
+    "name": "Vayne",
+    "cost": 4
+   },
+   {
+    "name": "Jhin",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Hyperpop Kobuko"
+ },
+ {
+  "stage": "6-1",
+  "level": 9,
+  "xp": 57,
+  "xp_max": 100,
+  "gold": 0,
+  "hp": 87,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Pyke",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Twisted Fate",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Sparring Gloves",
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Aurora",
+    "cost": 4
+   },
+   {
+    "name": "Swain",
+    "cost": 3
+   },
+   {
+    "name": "Evelynn",
+    "cost": 3
+   },
+   {
+    "name": "Nidalee",
+    "cost": 5
+   },
+   {
+    "name": "Taric",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Trickshot Vayne"
+ },
+ {
+  "stage": "2-1",
+  "level": 4,
+  "xp": 9,
+  "xp_max": 10,
+  "gold": 44,
+  "hp": 31,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Ashe",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Giant's Belt",
+   "Frying Pan",
+   "Sparring Gloves",
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Pyke",
+    "cost": 5
+   },
+   {
+    "name": "Rakan",
+    "cost": 7
+   },
+   {
+    "name": "Yone",
+    "cost": 4
+   },
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Zoe",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Swiftstriker Renekton"
+ },
+ {
+  "stage": "2-2",
+  "level": 4,
+  "xp": 0,
+  "xp_max": 10,
+  "gold": 5,
+  "hp": 32,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Ahri",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Garen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Leona",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod",
+   "Sparring Gloves",
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Kobuko",
+    "cost": 1
+   },
+   {
+    "name": "Kayle",
+    "cost": 4
+   },
+   {
+    "name": "Smeech",
+    "cost": 7
+   },
+   {
+    "name": "Gragas",
+    "cost": 2
+   },
+   {
+    "name": "Taliyah",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Choreographer Ahri"
+ },
+ {
+  "stage": "2-5",
+  "level": 5,
+  "xp": 1,
+  "xp_max": 20,
+  "gold": 2,
+  "hp": 88,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Karthus",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Viego",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mordekaiser",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Bard",
+    "cost": 3
+   },
+   {
+    "name": "Thresh",
+    "cost": 4
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Alune",
+    "cost": 4
+   },
+   {
+    "name": "Dr. Mundo",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Pentakill Kayle"
+ },
+ {
+  "stage": "3-1",
+  "level": 5,
+  "xp": 11,
+  "xp_max": 20,
+  "gold": 5,
+  "hp": 34,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Akali",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Ekko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Neeko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Lee Sin",
+    "cost": 5
+   },
+   {
+    "name": "Gnar",
+    "cost": 1
+   },
+   {
+    "name": "Elise",
+    "cost": 1
+   },
+   {
+    "name": "Wukong",
+    "cost": 4
+   },
+   {
+    "name": "Aurora",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "K/DA Lillia"
+ },
+ {
+  "stage": "3-2",
+  "level": 6,
+  "xp": 34,
+  "xp_max": 36,
+  "gold": 44,
+  "hp": 29,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kai'Sa",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Olaf",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yorick",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "B.F. Sword",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Vladimir",
+    "cost": 5
+   },
+   {
+    "name": "Gwen",
+    "cost": 5
+   },
+   {
+    "name": "Lee Sin",
+    "cost": 5
+   },
+   {
+    "name": "Vayne",
+    "cost": 4
+   },
+   {
+    "name": "Olaf",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Trickshot Draven"
+ },
+ {
+  "stage": "3-5",
+  "level": 6,
+  "xp": 6,
+  "xp_max": 36,
+  "gold": 5,
+  "hp": 82,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Lucian",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod"
+  ],
+  "shop": [
+   {
+    "name": "Yasuo",
+    "cost": 4
+   },
+   {
+    "name": "Nidalee",
+    "cost": 5
+   },
+   {
+    "name": "Graves",
+    "cost": 4
+   },
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Bard",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Jazz Jinx"
+ },
+ {
+  "stage": "4-1",
+  "level": 7,
+  "xp": 44,
+  "xp_max": 56,
+  "gold": 30,
+  "hp": 84,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Dr. Mundo",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Janna",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lee Sin",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Miss Fortune",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Wukong",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Xayah",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Frying Pan",
+   "Spatula",
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Akali",
+    "cost": 5
+   },
+   {
+    "name": "Aphelios",
+    "cost": 5
+   },
+   {
+    "name": "Kennen",
+    "cost": 1
+   },
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Samira",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Gu Feng Xayah"
+ },
+ {
+  "stage": "4-2",
+  "level": 7,
+  "xp": 44,
+  "xp_max": 56,
+  "gold": 30,
+  "hp": 96,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Elise",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Shyvana",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Gwen",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "B.F. Sword"
+  ],
+  "shop": [
+   {
+    "name": "Sett",
+    "cost": 1
+   },
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Teemo",
+    "cost": 5
+   },
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Nunu & Willump",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Ionic Spark Elise"
+ },
+ {
+  "stage": "4-5",
+  "level": 8,
+  "xp": 2,
+  "xp_max": 80,
+  "gold": 44,
+  "hp": 40,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ashe",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Syndra",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Ziggs",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Sparring Gloves",
+   "B.F. Sword",
+   "Frying Pan",
+   "Needlessly Large Rod"
+  ],
+  "shop": [
+   {
+    "name": "Nunu & Willump",
+    "cost": 5
+   },
+   {
+    "name": "Nasus",
+    "cost": 2
+   },
+   {
+    "name": "Yasuo",
+    "cost": 4
+   },
+   {
+    "name": "Dr. Mundo",
+    "cost": 5
+   },
+   {
+    "name": "Swain",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Juggernaut Ashe"
+ },
+ {
+  "stage": "5-1",
+  "level": 8,
+  "xp": 70,
+  "xp_max": 80,
+  "gold": 9,
+  "hp": 66,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lillia",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Seraphine",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Vi",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "B.F. Sword",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Sona",
+    "cost": 7
+   },
+   {
+    "name": "Olaf",
+    "cost": 1
+   },
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Bodyguard Jax"
+ },
+ {
+  "stage": "5-2",
+  "level": 9,
+  "xp": 96,
+  "xp_max": 100,
+  "gold": 2,
+  "hp": 28,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Mel",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Smeech",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "Tear Of The Goddess",
+   "Sparring Gloves",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Mel",
+    "cost": 4
+   },
+   {
+    "name": "Shyvana",
+    "cost": 4
+   },
+   {
+    "name": "Yone",
+    "cost": 4
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Swiftstriker Kayle"
+ },
+ {
+  "stage": "6-1",
+  "level": 9,
+  "xp": 35,
+  "xp_max": 100,
+  "gold": 50,
+  "hp": 30,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jhin",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lucian",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Nasus",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Smeech",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Vladimir",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Spatula",
+   "B.F. Sword",
+   "Recurve Bow",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Taliyah",
+    "cost": 5
+   },
+   {
+    "name": "Miss Fortune",
+    "cost": 5
+   },
+   {
+    "name": "Graves",
+    "cost": 4
+   },
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Classical Thresh"
+ },
+ {
+  "stage": "2-1",
+  "level": 4,
+  "xp": 8,
+  "xp_max": 10,
+  "gold": 50,
+  "hp": 51,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Aphelios",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ezreal",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Leona",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Sett",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayn",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Negatron Cloak",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Tibbers",
+    "cost": 3
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   },
+   {
+    "name": "Pyke",
+    "cost": 5
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Heartsteel Sett"
+ },
+ {
+  "stage": "2-2",
+  "level": 4,
+  "xp": 0,
+  "xp_max": 10,
+  "gold": 12,
+  "hp": 65,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Pyke",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Vayne",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Frying Pan",
+   "Tear Of The Goddess",
+   "Chain Vest",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Ahri",
+    "cost": 4
+   },
+   {
+    "name": "Mordekaiser",
+    "cost": 5
+   },
+   {
+    "name": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "name": "Ekko",
+    "cost": 3
+   },
+   {
+    "name": "Locke",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Juggernaut Vayne"
+ },
+ {
+  "stage": "2-5",
+  "level": 5,
+  "xp": 7,
+  "xp_max": 20,
+  "gold": 20,
+  "hp": 83,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Qiyana",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Frying Pan",
+   "Sparring Gloves",
+   "Spatula"
+  ],
+  "shop": [
+   {
+    "name": "Akali",
+    "cost": 5
+   },
+   {
+    "name": "Ziggs",
+    "cost": 1
+   },
+   {
+    "name": "Rell",
+    "cost": 5
+   },
+   {
+    "name": "Lucian",
+    "cost": 2
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Renegade Qiyana"
+ },
+ {
+  "stage": "3-1",
+  "level": 5,
+  "xp": 3,
+  "xp_max": 20,
+  "gold": 2,
+  "hp": 63,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Lillia",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Senna",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Nasus",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "Tear Of The Goddess",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Seraphine",
+    "cost": 2
+   },
+   {
+    "name": "Vladimir",
+    "cost": 5
+   },
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Briar",
+    "cost": 3
+   },
+   {
+    "name": "Kayn",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Bodyguard Kennen"
+ },
+ {
+  "stage": "3-2",
+  "level": 6,
+  "xp": 29,
+  "xp_max": 36,
+  "gold": 44,
+  "hp": 83,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Alistar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Nidalee",
+    "cost": 5
+   },
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Smeech",
+    "cost": 7
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Malzahar",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Renegade Aurora"
+ },
+ {
+  "stage": "3-5",
+  "level": 6,
+  "xp": 27,
+  "xp_max": 36,
+  "gold": 9,
+  "hp": 44,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Amumu",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Briar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Camille",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Kayn",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yasuo",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Spatula",
+   "Negatron Cloak",
+   "Tear Of The Goddess",
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Swain",
+    "cost": 3
+   },
+   {
+    "name": "Braum",
+    "cost": 3
+   },
+   {
+    "name": "Thresh",
+    "cost": 4
+   },
+   {
+    "name": "Jhin",
+    "cost": 4
+   },
+   {
+    "name": "Lucian",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Slayer Viego"
+ },
+ {
+  "stage": "4-1",
+  "level": 7,
+  "xp": 41,
+  "xp_max": 56,
+  "gold": 0,
+  "hp": 82,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Garen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kobuko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Teemo",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Tristana",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Vayne",
+    "cost": 4
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   },
+   {
+    "name": "Jhin",
+    "cost": 4
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Hyperpop Kobuko"
+ },
+ {
+  "stage": "4-2",
+  "level": 7,
+  "xp": 19,
+  "xp_max": 56,
+  "gold": 2,
+  "hp": 49,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Sparring Gloves",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Renekton",
+    "cost": 2
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Illaoi",
+    "cost": 2
+   },
+   {
+    "name": "Shyvana",
+    "cost": 4
+   },
+   {
+    "name": "Viego",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Trickshot Vayne"
+ },
+ {
+  "stage": "4-5",
+  "level": 8,
+  "xp": 53,
+  "xp_max": 80,
+  "gold": 0,
+  "hp": 65,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Ashe",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Renekton",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Vi",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Giant's Belt",
+   "Chain Vest",
+   "Recurve Bow",
+   "Tear Of The Goddess"
+  ],
+  "shop": [
+   {
+    "name": "Karthus",
+    "cost": 2
+   },
+   {
+    "name": "Sona",
+    "cost": 7
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   },
+   {
+    "name": "Alistar",
+    "cost": 4
+   },
+   {
+    "name": "Graves",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Swiftstriker Renekton"
+ },
+ {
+  "stage": "5-1",
+  "level": 8,
+  "xp": 13,
+  "xp_max": 80,
+  "gold": 20,
+  "hp": 58,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Ahri",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Alune",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Garen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Malzahar",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Viego",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod",
+   "Negatron Cloak",
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Jinx",
+    "cost": 4
+   },
+   {
+    "name": "Mel",
+    "cost": 4
+   },
+   {
+    "name": "Camille",
+    "cost": 2
+   },
+   {
+    "name": "Annie",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Choreographer Ahri"
+ },
+ {
+  "stage": "5-2",
+  "level": 9,
+  "xp": 62,
+  "xp_max": 100,
+  "gold": 0,
+  "hp": 21,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Karthus",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Spatula",
+   "Chain Vest",
+   "Sparring Gloves",
+   "B.F. Sword"
+  ],
+  "shop": [
+   {
+    "name": "Tristana",
+    "cost": 2
+   },
+   {
+    "name": "Draven",
+    "cost": 3
+   },
+   {
+    "name": "Tibbers",
+    "cost": 3
+   },
+   {
+    "name": "Sona",
+    "cost": 7
+   },
+   {
+    "name": "Leona",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Pentakill Kayle"
+ },
+ {
+  "stage": "6-1",
+  "level": 9,
+  "xp": 36,
+  "xp_max": 100,
+  "gold": 44,
+  "hp": 67,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Akali",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ekko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lillia",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Neeko",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Needlessly Large Rod"
+  ],
+  "shop": [
+   {
+    "name": "Jax",
+    "cost": 2
+   },
+   {
+    "name": "Alistar",
+    "cost": 4
+   },
+   {
+    "name": "Jinx",
+    "cost": 4
+   },
+   {
+    "name": "Twisted Fate",
+    "cost": 5
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "K/DA Lillia"
+ },
+ {
+  "stage": "2-1",
+  "level": 4,
+  "xp": 6,
+  "xp_max": 10,
+  "gold": 9,
+  "hp": 76,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Tear Of The Goddess"
+  ],
+  "shop": [
+   {
+    "name": "Nidalee",
+    "cost": 5
+   },
+   {
+    "name": "Seraphine",
+    "cost": 2
+   },
+   {
+    "name": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "name": "Galio",
+    "cost": 3
+   },
+   {
+    "name": "Baron Nashor",
+    "cost": 7
+   }
+  ],
+  "comp_hint": "Trickshot Draven"
+ },
+ {
+  "stage": "2-2",
+  "level": 4,
+  "xp": 2,
+  "xp_max": 10,
+  "gold": 5,
+  "hp": 45,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Jinx",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Yuumi",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Shyvana",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod",
+   "Sparring Gloves",
+   "Frying Pan",
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Gwen",
+    "cost": 5
+   },
+   {
+    "name": "Elise",
+    "cost": 1
+   },
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Gnar",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Jazz Jinx"
+ },
+ {
+  "stage": "2-5",
+  "level": 5,
+  "xp": 5,
+  "xp_max": 20,
+  "gold": 20,
+  "hp": 67,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Dr. Mundo",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Janna",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lee Sin",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Miss Fortune",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Wukong",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Taliyah",
+    "cost": 5
+   },
+   {
+    "name": "Kai'Sa",
+    "cost": 3
+   },
+   {
+    "name": "Yone",
+    "cost": 4
+   },
+   {
+    "name": "Pyke",
+    "cost": 5
+   },
+   {
+    "name": "Karthus",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Gu Feng Xayah"
+ },
+ {
+  "stage": "3-1",
+  "level": 5,
+  "xp": 13,
+  "xp_max": 20,
+  "gold": 60,
+  "hp": 46,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Elise",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gwen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Jinx",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Giant's Belt",
+   "Tear Of The Goddess",
+   "Recurve Bow",
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Lux",
+    "cost": 2
+   },
+   {
+    "name": "Miss Fortune",
+    "cost": 5
+   },
+   {
+    "name": "Graves",
+    "cost": 4
+   },
+   {
+    "name": "Kayle",
+    "cost": 4
+   },
+   {
+    "name": "Draven",
+    "cost": 3
+   }
+  ],
+  "comp_hint": "Ionic Spark Elise"
+ },
+ {
+  "stage": "3-2",
+  "level": 6,
+  "xp": 18,
+  "xp_max": 36,
+  "gold": 30,
+  "hp": 64,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ashe",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Syndra",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Taric",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Yorick",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Giant's Belt",
+   "Negatron Cloak",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Smeech",
+    "cost": 7
+   },
+   {
+    "name": "Gragas",
+    "cost": 2
+   },
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Mel",
+    "cost": 4
+   },
+   {
+    "name": "Ahri",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Juggernaut Ashe"
+ },
+ {
+  "stage": "3-5",
+  "level": 6,
+  "xp": 22,
+  "xp_max": 36,
+  "gold": 5,
+  "hp": 42,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lillia",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Nasus",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Vi",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Negatron Cloak",
+   "Recurve Bow",
+   "Frying Pan",
+   "Chain Vest"
+  ],
+  "shop": [
+   {
+    "name": "Baron Nashor",
+    "cost": 7
+   },
+   {
+    "name": "Gwen",
+    "cost": 5
+   },
+   {
+    "name": "Ashe",
+    "cost": 2
+   },
+   {
+    "name": "Tristana",
+    "cost": 2
+   },
+   {
+    "name": "Sett",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Bodyguard Jax"
+ },
+ {
+  "stage": "4-1",
+  "level": 7,
+  "xp": 28,
+  "xp_max": 56,
+  "gold": 50,
+  "hp": 40,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Frying Pan",
+   "Sparring Gloves",
+   "Tear Of The Goddess"
+  ],
+  "shop": [
+   {
+    "name": "Alistar",
+    "cost": 4
+   },
+   {
+    "name": "Smeech",
+    "cost": 7
+   },
+   {
+    "name": "Yasuo",
+    "cost": 4
+   },
+   {
+    "name": "Ziggs",
+    "cost": 1
+   },
+   {
+    "name": "Jhin",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Swiftstriker Kayle"
+ },
+ {
+  "stage": "4-2",
+  "level": 7,
+  "xp": 17,
+  "xp_max": 56,
+  "gold": 2,
+  "hp": 38,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jhin",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lucian",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Mel",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Nasus",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Smeech",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Thresh",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Vladimir",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Sparring Gloves"
+  ],
+  "shop": [
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Seraphine",
+    "cost": 2
+   },
+   {
+    "name": "Akali",
+    "cost": 5
+   },
+   {
+    "name": "Kennen",
+    "cost": 1
+   },
+   {
+    "name": "Thresh",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Classical Thresh"
+ },
+ {
+  "stage": "4-5",
+  "level": 8,
+  "xp": 22,
+  "xp_max": 80,
+  "gold": 9,
+  "hp": 57,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aphelios",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ezreal",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kayn",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Leona",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Syndra",
+    "cost": 3
+   },
+   {
+    "name": "Teemo",
+    "cost": 5
+   },
+   {
+    "name": "Zoe",
+    "cost": 1
+   },
+   {
+    "name": "Pyke",
+    "cost": 5
+   },
+   {
+    "name": "Illaoi",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Heartsteel Sett"
+ },
+ {
+  "stage": "5-1",
+  "level": 8,
+  "xp": 33,
+  "xp_max": 80,
+  "gold": 9,
+  "hp": 30,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Pyke",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Spatula"
+  ],
+  "shop": [
+   {
+    "name": "Taric",
+    "cost": 1
+   },
+   {
+    "name": "Lulu",
+    "cost": 2
+   },
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   },
+   {
+    "name": "Gragas",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Juggernaut Vayne"
+ },
+ {
+  "stage": "5-2",
+  "level": 9,
+  "xp": 16,
+  "xp_max": 100,
+  "gold": 12,
+  "hp": 74,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Graves",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kennen",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [],
+  "shop": [
+   {
+    "name": "Swain",
+    "cost": 3
+   },
+   {
+    "name": "Illaoi",
+    "cost": 2
+   },
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Qiyana",
+    "cost": 2
+   },
+   {
+    "name": "Lulu",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Renegade Qiyana"
+ },
+ {
+  "stage": "6-1",
+  "level": 9,
+  "xp": 31,
+  "xp_max": 100,
+  "gold": 20,
+  "hp": 58,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Ekko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Senna",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Lillia",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod"
+  ],
+  "shop": [
+   {
+    "name": "Teemo",
+    "cost": 5
+   },
+   {
+    "name": "Dr. Mundo",
+    "cost": 5
+   },
+   {
+    "name": "Akali",
+    "cost": 5
+   },
+   {
+    "name": "Sett",
+    "cost": 1
+   },
+   {
+    "name": "Lee Sin",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Bodyguard Kennen"
+ },
+ {
+  "stage": "2-1",
+  "level": 4,
+  "xp": 1,
+  "xp_max": 10,
+  "gold": 0,
+  "hp": 77,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Alistar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Mel",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Giant's Belt",
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Yuumi",
+    "cost": 4
+   },
+   {
+    "name": "Amumu",
+    "cost": 3
+   },
+   {
+    "name": "Teemo",
+    "cost": 5
+   },
+   {
+    "name": "Karthus",
+    "cost": 2
+   },
+   {
+    "name": "Taric",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Renegade Aurora"
+ },
+ {
+  "stage": "2-2",
+  "level": 4,
+  "xp": 5,
+  "xp_max": 10,
+  "gold": 5,
+  "hp": 94,
+  "board_max": 4,
+  "board": [
+   {
+    "name": "Amumu",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Briar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Camille",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayn",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Viego",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Sparring Gloves",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Bard",
+    "cost": 3
+   },
+   {
+    "name": "Samira",
+    "cost": 2
+   },
+   {
+    "name": "Baron Nashor",
+    "cost": 7
+   },
+   {
+    "name": "Mel",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Slayer Viego"
+ },
+ {
+  "stage": "2-5",
+  "level": 5,
+  "xp": 5,
+  "xp_max": 20,
+  "gold": 44,
+  "hp": 98,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Garen",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kobuko",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lulu",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Swain",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Teemo",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Ziggs",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "Giant's Belt"
+  ],
+  "shop": [
+   {
+    "name": "Yorick",
+    "cost": 4
+   },
+   {
+    "name": "Smeech",
+    "cost": 7
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   },
+   {
+    "name": "Lee Sin",
+    "cost": 5
+   },
+   {
+    "name": "Vayne",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Hyperpop Kobuko"
+ },
+ {
+  "stage": "3-1",
+  "level": 5,
+  "xp": 16,
+  "xp_max": 20,
+  "gold": 12,
+  "hp": 21,
+  "board_max": 5,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Pyke",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Yorick",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Vayne",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Twisted Fate",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest",
+   "Spatula",
+   "B.F. Sword"
+  ],
+  "shop": [
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Evelynn",
+    "cost": 3
+   },
+   {
+    "name": "Sona",
+    "cost": 7
+   },
+   {
+    "name": "Ahri",
+    "cost": 4
+   },
+   {
+    "name": "Yasuo",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Trickshot Vayne"
+ },
+ {
+  "stage": "3-2",
+  "level": 6,
+  "xp": 8,
+  "xp_max": 36,
+  "gold": 44,
+  "hp": 35,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Ashe",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Bard",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Jax",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Vi",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Zac",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Negatron Cloak",
+   "Giant's Belt",
+   "Tear Of The Goddess",
+   "Frying Pan"
+  ],
+  "shop": [
+   {
+    "name": "Nidalee",
+    "cost": 5
+   },
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Lucian",
+    "cost": 2
+   },
+   {
+    "name": "Senna",
+    "cost": 3
+   },
+   {
+    "name": "Seraphine",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Swiftstriker Renekton"
+ },
+ {
+  "stage": "3-5",
+  "level": 6,
+  "xp": 35,
+  "xp_max": 36,
+  "gold": 9,
+  "hp": 53,
+  "board_max": 6,
+  "board": [
+   {
+    "name": "Ahri",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Garen",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Viego",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Malzahar",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yone",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Akali",
+    "cost": 5
+   },
+   {
+    "name": "Rell",
+    "cost": 5
+   },
+   {
+    "name": "Sett",
+    "cost": 1
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   },
+   {
+    "name": "Gragas",
+    "cost": 2
+   }
+  ],
+  "comp_hint": "Choreographer Ahri"
+ },
+ {
+  "stage": "4-1",
+  "level": 7,
+  "xp": 2,
+  "xp_max": 56,
+  "gold": 30,
+  "hp": 93,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Karthus",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Kayle",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Locke",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Mordekaiser",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "B.F. Sword",
+   "Negatron Cloak"
+  ],
+  "shop": [
+   {
+    "name": "Sett",
+    "cost": 1
+   },
+   {
+    "name": "Yone",
+    "cost": 4
+   },
+   {
+    "name": "Vladimir",
+    "cost": 5
+   },
+   {
+    "name": "Braum",
+    "cost": 3
+   },
+   {
+    "name": "Aphelios",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Pentakill Kayle"
+ },
+ {
+  "stage": "4-2",
+  "level": 7,
+  "xp": 15,
+  "xp_max": 56,
+  "gold": 5,
+  "hp": 72,
+  "board_max": 7,
+  "board": [
+   {
+    "name": "Akali",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Ekko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Evelynn",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Neeko",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Seraphine",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest",
+   "Needlessly Large Rod",
+   "Sparring Gloves"
+  ],
+  "shop": [
+   {
+    "name": "Janna",
+    "cost": 5
+   },
+   {
+    "name": "Vladimir",
+    "cost": 5
+   },
+   {
+    "name": "Kai'Sa",
+    "cost": 3
+   },
+   {
+    "name": "Ezreal",
+    "cost": 2
+   },
+   {
+    "name": "Katarina",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "K/DA Lillia"
+ },
+ {
+  "stage": "4-5",
+  "level": 8,
+  "xp": 65,
+  "xp_max": 80,
+  "gold": 9,
+  "hp": 69,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Draven",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gnar",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Gragas",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Kai'Sa",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Olaf",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Yorick",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [],
+  "waiting_items": [
+   "Negatron Cloak",
+   "Frying Pan",
+   "Spatula"
+  ],
+  "shop": [
+   {
+    "name": "K'Sante",
+    "cost": 3
+   },
+   {
+    "name": "Lulu",
+    "cost": 2
+   },
+   {
+    "name": "Tibbers",
+    "cost": 3
+   },
+   {
+    "name": "Gwen",
+    "cost": 5
+   },
+   {
+    "name": "Zac",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Trickshot Draven"
+ },
+ {
+  "stage": "5-1",
+  "level": 8,
+  "xp": 17,
+  "xp_max": 80,
+  "gold": 50,
+  "hp": 28,
+  "board_max": 8,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Braum",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Galio",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Jinx",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lucian",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Smeech",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Shyvana",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Yuumi",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Chain Vest",
+   "Tear Of The Goddess",
+   "Frying Pan",
+   "Sparring Gloves"
+  ],
+  "shop": [
+   {
+    "name": "Alune",
+    "cost": 4
+   },
+   {
+    "name": "Zac",
+    "cost": 4
+   },
+   {
+    "name": "Renekton",
+    "cost": 2
+   },
+   {
+    "name": "Elise",
+    "cost": 1
+   },
+   {
+    "name": "Xayah",
+    "cost": 4
+   }
+  ],
+  "comp_hint": "Jazz Jinx"
+ },
+ {
+  "stage": "5-2",
+  "level": 9,
+  "xp": 53,
+  "xp_max": 100,
+  "gold": 9,
+  "hp": 57,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Alune",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Dr. Mundo",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Janna",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "K'Sante",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Lee Sin",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Leona",
+    "stars": 2,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Xayah",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Miss Fortune",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Wukong",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Needlessly Large Rod",
+   "Tear Of The Goddess",
+   "B.F. Sword",
+   "Recurve Bow"
+  ],
+  "shop": [
+   {
+    "name": "Jhin",
+    "cost": 4
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Neeko",
+    "cost": 1
+   },
+   {
+    "name": "Ziggs",
+    "cost": 1
+   },
+   {
+    "name": "Nunu & Willump",
+    "cost": 5
+   }
+  ],
+  "comp_hint": "Gu Feng Xayah"
+ },
+ {
+  "stage": "6-1",
+  "level": 9,
+  "xp": 82,
+  "xp_max": 100,
+  "gold": 2,
+  "hp": 89,
+  "board_max": 9,
+  "board": [
+   {
+    "name": "Annie",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Aurora",
+    "stars": 2,
+    "items": []
+   },
+   {
+    "name": "Elise",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "bench": [
+   {
+    "name": "Swain",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Jinx",
+    "stars": 1,
+    "items": []
+   },
+   {
+    "name": "Shyvana",
+    "stars": 1,
+    "items": []
+   }
+  ],
+  "waiting_items": [
+   "Recurve Bow",
+   "Tear Of The Goddess",
+   "Frying Pan",
+   "B.F. Sword"
+  ],
+  "shop": [
+   {
+    "name": "Locke",
+    "cost": 4
+   },
+   {
+    "name": "Qiyana",
+    "cost": 2
+   },
+   {
+    "name": "Kayn",
+    "cost": 1
+   },
+   {
+    "name": "Lillia",
+    "cost": 1
+   },
+   {
+    "name": "Zoe",
+    "cost": 1
+   }
+  ],
+  "comp_hint": "Ionic Spark Elise"
+ }
+]
