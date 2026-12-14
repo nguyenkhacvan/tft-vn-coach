@@ -74,7 +74,7 @@ Tính năng mới vào sau cờ tắt mặc định, bật thử trên máy ch�
 
 Một phiên Antigravity = một phiên bản. Không giao cả lộ trình trong một phiên.
 
-### Gate 0 — Probe GEP độc lập (làm trước tiên)
+### Gate 0 — Probe GEP độc lập (thực hiện ở v1.6.9, sau v1.6.6–v1.6.8)
 
 - Dựng `tools/gep_probe/` riêng, **không chạm code coach**, HARD STOP sau khi bàn giao probe.
 - `setRequiredFeatures()` retry mỗi 1–2s; log `getRunningGameInfo()` tránh kết luận oan khi GameID khác 28164.
@@ -82,7 +82,7 @@ Một phiên Antigravity = một phiên bản. Không giao cả lộ trình tron
 - **Phán quyết:** có board + bench + items → GEP là nguồn chính; chỉ có gold/hp/stage/store → coi như chết, chuyển nhánh jcc_s18 (thanh máu/chevron/đồ gắn đo lại trên ảnh client PC UE5 + máy trạng thái mua/bán chỉ làm tín hiệu phụ).
 - Dọn code ở bước này: không. Gate 0 chỉ trả lời câu hỏi nguồn dữ liệu.
 
-### v1.6.6 — Cầm máu (làm song song lúc chờ test Gate 0)
+### v1.6.6 — Cầm máu (phiên đầu tiên)
 
 - ThreadPool dùng chung: pool OCR riêng 2–4 worker tách khỏi LLM, mỗi worker tự mở `mss` (threading.local), `reset_pool` có khóa.
 - Ghim SHA-256 cho zip + exe + DLL lõi của llama-server; không bao giờ bịa hash.
@@ -98,7 +98,7 @@ Một phiên Antigravity = một phiên bản. Không giao cả lộ trình tron
 - Diệt 47 `except: pass` về **0**; test AST cấm bare except và `Pass/Ellipsis/Continue/Return` không log.
 - Gom `AppConfig` một chỗ; tách dữ liệu patch ra JSON.
 - Mổ `_run_v16_pyside6` 1.807 dòng thành State/Controller/View; mỗi hàm độ phức tạp ≤15.
-- Thiết kế lớp DataSource + StateStore **sau** phán quyết Gate 0, cùng đợt mổ UI để tránh viết khung trừu tượng hai lần.
+- Chưa thiết kế DataSource ở bản này: Gate 0 ở v1.6.9, DataSource + StateStore làm sau phán quyết Gate 0 (v1.6.9) để tránh viết khung trừu tượng hai lần.
 - Phím giữ soi hex qua RegisterHotKey + QTimer 50ms GetAsyncKeyState, không hook bàn phím toàn cục.
 - **Đã xóa:** tab Log AI, drawer 6→3 tab, UI Tk rút thành hộp báo lỗi, contested/hex mặc định tắt.
 
@@ -167,7 +167,7 @@ Bỏ qua ràng buộc giấy phép theo chốt chủ dự án, nhưng **lấy ý
 
 ## 7. Tóm tắt một dòng mỗi phiên
 
-Gate 0 trả lời nguồn dữ liệu → v1.6.6 cầm máu hiệu năng/đóng gói → v1.6.7 dọn nền, mổ UI, diệt nuốt lỗi → v1.6.8 vận hành tự phục hồi → v1.6.9+ mới thêm tính năng, mỗi bản xóa một thứ thừa và đo bằng số.
+v1.6.6 cầm máu hiệu năng/đóng gói → v1.6.7 dọn nền, mổ UI, diệt nuốt lỗi → v1.6.8 vận hành tự phục hồi → v1.6.9 Gate 0 trả lời nguồn dữ liệu rồi mới thêm tính năng, mỗi bản xóa một thứ thừa và đo bằng số.
 
 ## Siết kế hoạch sau phản biện Gemini 14/12/2026 — bắt buộc
 - Golden Snapshot Test trước khi mổ code: khóa state → panel/shop

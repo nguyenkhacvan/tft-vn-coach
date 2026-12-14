@@ -6,7 +6,7 @@ repo `nguyenkhacvan/tft-vn-coach`, Release v1.6.5 kèm model LLM.
 ## Mục lục
 
 1. [Mục tiêu và nguyên tắc](#1-mục-tiêu-và-nguyên-tắc)
-2. [Gate 0 — Test Overwolf GEP trước tiên](#2-gate-0--test-overwolf-gep-trước-tiên)
+2. [Gate 0 — Test Overwolf GEP (thực hiện ở v1.6.9)](#2-gate-0--test-overwolf-gep-thực-hiện-ở-v169)
 3. [Nhánh dự phòng — jcc_s18 đọc bàn 3D](#3-nhánh-dự-phòng--jcc_s18-đọc-bàn-3d)
 4. [v1.6.6 — Cầm máu hiệu năng và bảo mật thực thi](#4-v166--cầm-máu-hiệu-năng-và-bảo-mật-thực-thi)
 5. [v1.6.7 — Dọn nền và phẫu thuật UI](#5-v167--dọn-nền-và-phẫu-thuật-ui)
@@ -24,11 +24,13 @@ hiệu suất đo được, lỗi truy vết được, tự khôi phục — và
 bàn 3D đáng tin. Thứ tự bắt buộc:
 
 ```text
-Gate 0 GEP → v1.6.6 → v1.6.7 → v1.6.8 → v1.6.9+ tính năng mới
+v1.6.6 → v1.6.7 → v1.6.8 → v1.6.9 Gate 0 GEP + tính năng mới
 ```
 
-- **Test GEP trước:** được thì tích hợp GEP, không được thì chuyển
-  nhánh dự phòng jcc_s18. Không xây sâu trên nguồn chưa chứng minh.
+- **Gate 0 GEP ở v1.6.9** (Nguyễn chốt 14/12/2026 chiều): dọn code
+  và vận hành v1.6.6–v1.6.8 làm trước; tới v1.6.9 mới test GEP,
+  được thì tích hợp, không được thì chuyển nhánh dự phòng jcc_s18.
+  Không làm probe GEP trước v1.6.9.
 - **Fix/cải tiến trước, tính năng mới cuối cùng.** Đóng băng tính
   năng mới tới hết v1.6.8.
 - **Mỗi phiên khóa đúng một phiên bản.** Qua cổng nghiệm thu và
@@ -45,7 +47,7 @@ Gate 0 GEP → v1.6.6 → v1.6.7 → v1.6.8 → v1.6.9+ tính năng mới
 
 ---
 
-## 2. Gate 0 — Test Overwolf GEP trước tiên
+## 2. Gate 0 — Test Overwolf GEP (thực hiện ở v1.6.9)
 
 ### 2.1 Vì sao GEP
 
@@ -354,7 +356,7 @@ Chỉ mở sau cổng v1.6.8. Mỗi đợt tối đa một nhóm tính năng, kh
 độ trễ p95 quá +50ms, kèm test hồi quy trên log trận thật, một liếc
 hiểu, tắt được, không chắc hiện `?`.
 
-Thứ tự: board theo level + nút "vì sao" → nhịp mất máu/đồng hồ kinh
+Thứ tự: Gate 0 probe GEP + phán quyết (mục 2) → board theo level + nút "vì sao" → nhịp mất máu/đồng hồ kinh
 tế/chế độ khẩn cấp HP thấp → badge GIỮ HỘ/FLEX + verdict
 GHÉP NGAY/CHỜ → hướng comp ở 2-1 → scout + board đối thủ (GEP) →
 tổng kết sau trận 60 giây + lịch sử 10 trận. Chi tiết:
@@ -401,7 +403,7 @@ test cũ trong `tests/test_all.py`, dependency ngoài trong
    ghi trung thực, không khai báo ảo.
 
 ## Siết Gate 0 sau phản biện Gemini 14/12/2026 — bắt buộc
-- HARD STOP: phiên đầu chỉ dựng probe `tools/gep_probe/` độc lập,
+- HARD STOP: phiên Gate 0 (v1.6.9) chỉ dựng probe `tools/gep_probe/` độc lập,
   không chạm code coach, không code DataSource trước phán quyết.
 - `setRequiredFeatures()` retry mỗi 1–2s tới khi thành công;
   log `getRunningGameInfo()` để không kết luận oan khi GameID khác.
@@ -410,8 +412,8 @@ test cũ trong `tests/test_all.py`, dependency ngoài trong
   độ trễ <1s khi roll nhanh kèm ảnh đối chiếu, test getInfo giữa trận.
 - jcc_s18 phải đo lại thanh máu/chevron/icon trên ảnh client PC UE5;
   máy trạng thái mua-bán chỉ tín hiệu phụ, không nguồn sự thật chính.
-- v1.6.6 làm song song lúc chờ test, chưa thêm DataSource;
-  DataSource thiết kế ở v1.6.7 sau phán quyết Gate 0.
+- v1.6.6–v1.6.8 chưa thêm DataSource; DataSource thiết kế ở
+  v1.6.9 sau phán quyết Gate 0.
 
 ## Cập nhật thứ tự — Nguyễn chốt 14/12/2026 chiều
 Gate 0 test GEP chuyển về v1.6.9 cùng giai đoạn tính năng mới.
