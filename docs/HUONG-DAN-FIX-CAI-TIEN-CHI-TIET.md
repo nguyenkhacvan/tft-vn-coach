@@ -247,3 +247,12 @@ số đo thật; thảo luận code với Gemini trước/song song.
     diff, test giải nén sạch, McCabe, bằng chứng sai hash, hạng mục
     chưa kiểm chứng trên Windows/client thật. Clean-room: chỉ đọc
     ý tưởng repo mẫu, không chép mã nguồn không giấy phép.
+
+## Quyết định nguồn dữ liệu bàn — Nguyễn chốt 14/12/2026
+Dùng Overwolf GEP làm nguồn dữ liệu bàn chính. Kiến trúc: tiến trình
+đọc GEP nhỏ (app Overwolf tối thiểu, GameID 28164) nhận event
+board_pieces/opponent_board_pieces/shop/bench/gold/health/roster,
+gửi JSON qua localhost cho coach Python; lớp DataSource ưu tiên GEP,
+GEP chết rơi về OCR. Không xây lại coach. Gate 0: test 1 trận tài
+khoản phụ client VN, ghi log event, đối chiếu sống/một phần/chết
+trước khi tích hợp sâu. Máy cần cài Overwolf chạy nền.
