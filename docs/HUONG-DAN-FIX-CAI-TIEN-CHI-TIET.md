@@ -412,3 +412,9 @@ test cũ trong `tests/test_all.py`, dependency ngoài trong
   máy trạng thái mua-bán chỉ tín hiệu phụ, không nguồn sự thật chính.
 - v1.6.6 làm song song lúc chờ test, chưa thêm DataSource;
   DataSource thiết kế ở v1.6.7 sau phán quyết Gate 0.
+
+## Cập nhật thứ tự — Nguyễn chốt 14/12/2026 chiều
+Gate 0 test GEP chuyển về v1.6.9 cùng giai đoạn tính năng mới.
+Thứ tự mới: v1.6.6 cầm máu → v1.6.7 dọn nền/UI → v1.6.8 vận hành
+→ v1.6.9 Gate 0 probe GEP + phán quyết + DataSource/jcc_s18 +
+tính năng mới. Không làm probe GEP trước v1.6.9.

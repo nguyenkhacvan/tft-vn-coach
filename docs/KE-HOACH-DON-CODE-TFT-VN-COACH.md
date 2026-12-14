@@ -186,3 +186,7 @@ Gate 0 trả lời nguồn dữ liệu → v1.6.6 cầm máu hiệu năng/đóng
   → AppConfig/dữ liệu JSON → tách lõi state/rules → mổ UI View →
   dọn except/print theo module; DataSource sau phán quyết Gate 0;
   phân loại từng except pass, không diệt cơ học.
+
+## Cập nhật thứ tự — Nguyễn chốt 14/12/2026 chiều
+Gate 0 test GEP chuyển về v1.6.9. Dọn code và vận hành
+v1.6.6–v1.6.8 làm trước, GEP/tính năng mới cuối cùng.
